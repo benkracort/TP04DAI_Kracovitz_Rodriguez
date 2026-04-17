@@ -1,0 +1,17 @@
+{
+  "name": "tp04dai_kracovitz_rodriguez",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "date": "^2.0.6",
+    "express": "^5.2.1"
+  }
+}
